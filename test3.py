@@ -1,5 +1,5 @@
 print ("hellow")
 a= 2
-b= 4
+b= 3
 c= a+b
 print (c)
